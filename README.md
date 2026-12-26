@@ -8,11 +8,9 @@ rua a pessoa está.
 
 ## Onde estão os arquivos
 
-Na página [Releases](../../releases). Cada versão tem a data do mapa e, para cada
-estado, dois arquivos:
-
-- `UF.bin`: os municípios do estado, um depois do outro;
-- `UF.json`: onde começa cada município, o tamanho e a conferência SHA-256.
+- `UF/CODIGO.bin`: as ruas de um município;
+- `UF.json`: a versão do mapa e, de cada município do estado, o tamanho e a
+  conferência SHA-256.
 
 O município é identificado pelo código da tabela TOM da Receita Federal (São Paulo
 é 7107): https://www.gov.br/receitafederal/dados/municipios.csv
