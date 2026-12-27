@@ -66,8 +66,8 @@ dados de:
   https://creativecommons.org/publicdomain/zero/1.0/
 
 O que foi mudado: só o Brasil, separado por município, só nome e posição, sem
-repetidos, sem lugares fechados e sem quem costuma ser uma pessoa atendendo
-sozinha.
+repetidos, sem lugares fechados e sem a maior parte de quem costuma ser uma
+pessoa atendendo sozinha.
 
 ## Aviso
 
