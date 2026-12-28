@@ -12,7 +12,8 @@ estabelecimentos há só o nome e o ponto no mapa, sem telefone, e-mail ou ender
 - `UF/CODIGO.bin`: as ruas de um município;
 - `UF.json`: a versão do mapa e, de cada município do estado, o tamanho e a
   conferência SHA-256;
-- `UF/CODIGO.lugares` e `UF.lugares.json`: o mesmo, para os estabelecimentos.
+- `UF/CODIGO.lugares` e `UF.lugares.json`: o mesmo, para os estabelecimentos;
+- `UF/CODIGO.limite` e `UF.limites.json`: o mesmo, para o limite do município.
 
 O município é identificado pelo código da tabela TOM da Receita Federal (São Paulo
 é 7107): https://www.gov.br/receitafederal/dados/municipios.csv
@@ -36,9 +37,15 @@ quadro, por lugar: x e y em 1e-5 grau a partir do canto (varint zigzag), 1 byte
 (1 = lugar grande, como supermercado ou hospital), tamanho do nome em bytes
 (varint zigzag) e o nome em UTF-8.
 
-## Licença e créditos das ruas
+## Formato dos limites
 
-Arquivos `UF.json` e `.bin`. Os dados estão sob a licença **Open Database License (ODbL) 1.0**:
+`LIMITE1` e uma quebra de linha, tamanho do cabeçalho, cabeçalho em JSON (versão)
+e um bloco zlib. Por contorno, de fora ou de buraco: quantos pontos e os pontos em
+1e-5 grau, cada um relativo ao anterior (varint zigzag). Não é o limite oficial.
+
+## Licença e créditos das ruas e dos limites
+
+Arquivos `UF.json`, `.bin`, `.limite` e `.limites.json`. Os dados estão sob a licença **Open Database License (ODbL) 1.0**:
 https://opendatacommons.org/licenses/odbl/1-0/
 
 - © OpenStreetMap contributors. Available under the Open Database License.
@@ -50,7 +57,8 @@ Quem usar ou modificar estes dados precisa manter os créditos e publicar a base
 modificada sob a mesma licença.
 
 O que foi mudado: só ruas do Brasil, separadas por município, com o traçado
-simplificado em até 2 metros.
+simplificado em até 2 metros, e limites dos municípios com o traçado simplificado
+em cerca de 11 metros.
 
 ## Licença e créditos dos estabelecimentos
 
