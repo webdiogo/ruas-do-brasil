@@ -18,6 +18,12 @@ estabelecimentos há só o nome e o ponto no mapa, sem telefone, e-mail ou ender
 O município é identificado pelo código da tabela TOM da Receita Federal (São Paulo
 é 7107): https://www.gov.br/receitafederal/dados/municipios.csv
 
+## Avisos de norma nova
+
+`avisos/avisos_v1.json`: textos curtos sobre normas de trânsito novas, com o endereço
+da fonte oficial, que o mesmo aplicativo mostra ao abrir. Não é fonte oficial. O número
+`versao` sobe a cada mudança.
+
 ## Formato das ruas
 
 1. `RUAS1` e uma quebra de linha;

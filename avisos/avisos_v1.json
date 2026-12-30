@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "versao": 2,
+ "avisos": [
+  {
+   "id": "2026-12-30-lei-15618",
+   "data": "2026-12-30",
+   "titulo": "CTB ganha o art. 67-F",
+   "norma": "Lei nº 15.618/2026",
+   "resumo": "O novo artigo trata da segurança e da saúde do motorista profissional em relação ao veículo que ele dirige.",
+   "o_que_muda": [
+    "Os padrões de segurança e de saúde do motorista, quanto às características construtivas e técnicas do veículo, têm por parâmetro as especificações do fabricante, de acordo com o homologado pela autoridade competente.",
+    "As outras normas de segurança e saúde no trabalho continuam valendo."
+   ],
+   "na_fiscalizacao": "A lei não cria infração nem código de enquadramento. Nenhuma ficha do app mudou.",
+   "vigencia": "Em vigor desde 30/12/2026, dia da publicação.",
+   "fonte": {
+    "nome": "Diário Oficial da União, 30/12/2026",
+    "url": "https://www.in.gov.br/web/dou/-/lei-n-15.618-de-29-de-dezembro-de-2026-753320771"
+   },
+   "artigo_ctb": "67-F"
+  }
+ ]
+}
