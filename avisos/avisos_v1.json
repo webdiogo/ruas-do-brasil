@@ -1,7 +1,27 @@
 {
  "schema_version": 1,
- "versao": 2,
+ "versao": 3,
  "avisos": [
+  {
+   "id": "2026-12-30-portaria-prf-207",
+   "data": "2026-12-30",
+   "titulo": "Fim de ano: limite de tamanho e peso em pista simples de rodovia federal",
+   "norma": "Portaria DIOP/PRF nº 207/2026",
+   "resumo": "A PRF proibiu veículos e combinações acima dos limites de peso ou tamanho nos trechos de pista simples das rodovias federais, em três horários do fim de ano.",
+   "o_que_muda": [
+    "Horários: 31/12/2026, das 16h às 22h; 01/01/2027, das 6h às 12h; 03/01/2027, das 16h às 22h.",
+    "Vale para o veículo ou a combinação que passar de qualquer um destes limites: 2,60 m de largura, 4,40 m de altura, 19,80 m de comprimento total ou 58,5 toneladas de Peso Bruto Total Combinado (PBTC).",
+    "Vale com ou sem Autorização Especial de Trânsito (AET) ou Autorização Específica (AE), inclusive para combinações de carga (CVC) e de transporte de veículos (CTV e CTVP).",
+    "Não há restrição no Acre, Amazonas, Amapá, Pará e Roraima."
+   ],
+   "na_fiscalizacao": "Só em trecho de pista simples de rodovia federal, dentro do horário. Descumprir é infração do art. 187, I, do CTB, código 574-61. Pela portaria, o veículo autuado fica liberado para circular quando termina o horário. A ficha 574-61 não mudou e não prevê medida administrativa. Não se aplica a rodovia estadual nem a via municipal.",
+   "vigencia": "Em vigor desde 30/12/2026, dia da publicação. O último horário de restrição do anexo termina em 03/01/2027, às 22h.",
+   "fonte": {
+    "nome": "Diário Oficial da União, 30/12/2026",
+    "url": "https://www.in.gov.br/web/dou/-/portaria-diop/prf-n-207-de-29-de-dezembro-de-2026-753413721"
+   },
+   "artigo_ctb": "187"
+  },
   {
    "id": "2026-12-30-lei-15618",
    "data": "2026-12-30",
